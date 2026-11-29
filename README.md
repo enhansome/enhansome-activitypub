@@ -30,12 +30,12 @@ Information for developers and implementers.
 Services supporting ActivityPub federation.
 
 * [PeerTube](https://github.com/Chocobozzz/PeerTube) ⭐ 15,440 | 🐛 662 | 🌐 TypeScript | 📅 2026-11-27 - Video streaming platform with ActivityPub and WebTorrent.
-* [Lemmy](https://github.com/dessalines/lemmy) ⭐ 14,694 | 🐛 127 | 🌐 Rust | 📅 2026-11-27 - Building a federated alternative to reddit in rust.
-* [Misskey](https://github.com/syuilo/misskey) ⭐ 11,408 | 🐛 2,494 | 🌐 TypeScript | 📅 2026-11-26 - Microblogging service based on ActivityPub.
+* [Lemmy](https://github.com/dessalines/lemmy) ⭐ 14,693 | 🐛 131 | 🌐 Rust | 📅 2026-11-28 - Building a federated alternative to reddit in rust.
+* [Misskey](https://github.com/syuilo/misskey) ⭐ 11,410 | 🐛 2,494 | 🌐 TypeScript | 📅 2026-11-26 - Microblogging service based on ActivityPub.
 * [Plume](https://github.com/Plume-org/Plume) ⭐ 2,222 | 🐛 168 | 🌐 Rust | 📅 2025-04-08 - Federated blogging engine with ActivityPub.
 * [Takahē](https://github.com/jointakahe/takahe) ⭐ 1,170 | 🐛 83 | 🌐 Python | 📅 2024-08-28 - a multi-domain ActivityPub social network server, written in Python.
-* [Bonfire](https://github.com/bonfire-networks/bonfire-app) ⭐ 955 | 🐛 468 | 🌐 Elixir | 📅 2026-11-27 - a federated digital spaces, written in Elixir
-* [NeoDB](https://github.com/neodb-social/neodb) ⭐ 915 | 🐛 90 | 🌐 Python | 📅 2026-11-28 - an ActivityPub server tracking and review what you read/watch/listen/play.
+* [Bonfire](https://github.com/bonfire-networks/bonfire-app) ⭐ 956 | 🐛 472 | 🌐 Elixir | 📅 2026-11-29 - a federated digital spaces, written in Elixir
+* [NeoDB](https://github.com/neodb-social/neodb) ⭐ 916 | 🐛 89 | 🌐 Python | 📅 2026-11-28 - an ActivityPub server tracking and review what you read/watch/listen/play.
 * [Rustodon](https://github.com/rustodon/rustodon) ⭐ 876 | 🐛 36 | 🌐 Rust | 📅 2021-07-05 - A Mastodon-compatible, ActivityPub-speaking server in Rust.
 * [Postmarks](https://github.com/ckolderup/postmarks) ⭐ 548 | 🐛 78 | 🌐 JavaScript | 📅 2026-05-15 - A single-user bookmarking server for the Fediverse.
 * [Mbin](https://github.com/MbinOrg/mbin) ⭐ 436 | 🐛 140 | 🌐 PHP | 📅 2026-11-27 - A federated content aggregator, content rating, dissussion and microblogging platform
@@ -90,7 +90,7 @@ A little help for implementing ActivityPub.
 
 Connecting the ActivityPub federation with another federation.
 
-* [Bridgy Fed](https://github.com/snarfed/bridgy-fed) ⭐ 1,259 | 🐛 198 | 🌐 Python | 📅 2026-11-28 - A bridge between IndieWeb and ActivityPub, OStatus.
+* [Bridgy Fed](https://github.com/snarfed/bridgy-fed) ⭐ 1,259 | 🐛 200 | 🌐 Python | 📅 2026-11-28 - A bridge between IndieWeb and ActivityPub, OStatus.
 * [RSS to ActivityPub](https://github.com/dariusk/rss-to-activitypub) ⭐ 584 | 🐛 24 | 🌐 JavaScript | 📅 2021-10-12 - An RSS to ActivityPub converter.
 * [GNU social ActivityPub Plugin](https://notabug.org/diogo/gnu-social/src/nightly/plugins/ActivityPub) - Plugin for GNU social to add ActivityPub support.
 * [Hatsu](https://hatsu.cli.rs/) - A self-hosted bridge that interacts with fediverse on behalf of your static site.
@@ -107,4 +107,4 @@ Connecting the ActivityPub federation with another federation.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
